@@ -1,0 +1,46 @@
+<!doctype html>
+<!--
+  Fixture 01: correctly functioning skip link.
+  Skip link is the first focusable element, hidden off-screen until focused,
+  targets <main tabindex="-1">.
+  Expected: baseline 10 Tabs (skip + 8 nav + first main link);
+            assisted Tab(1) -> Enter -> Tab(2) = 3 keystrokes; saved 7; 70%.
+            SKIP_LINK_NAVIGATION_SUCCESS (pass).
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Fixture 01 - working skip link</title>
+    <style>
+      body { margin: 0; font-family: sans-serif; }
+      header { padding: 1rem; background: #eee; }
+      nav ul { list-style: none; margin: 0; padding: 0; }
+      nav li { padding: 0.25rem 0; }
+      main { padding: 1rem; min-height: 1200px; }
+    </style>
+    <style>
+      .skip-link { position: absolute; left: 0; top: -100px; padding: 0.5rem; background: #000; color: #fff; }
+      .skip-link:focus { top: 0; }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header>
+      <nav aria-label="Primary"><ul>
+      <li><a href="/page-1">Section 1</a></li>
+      <li><a href="/page-2">Section 2</a></li>
+      <li><a href="/page-3">Section 3</a></li>
+      <li><a href="/page-4">Section 4</a></li>
+      <li><a href="/page-5">Section 5</a></li>
+      <li><a href="/page-6">Section 6</a></li>
+      <li><a href="/page-7">Section 7</a></li>
+      <li><a href="/page-8">Section 8</a></li>      </ul></nav>
+    </header>
+  <main id="main" tabindex="-1">
+    <h1>Article title</h1>
+    <p>Introductory paragraph.</p>
+    <a href="/article/read-more" id="first-content-link">Read the full article</a>
+    <a href="/article/related">Related article</a>
+  </main>
+  </body>
+</html>

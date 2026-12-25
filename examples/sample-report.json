@@ -1,0 +1,754 @@
+{
+  "schemaVersion": "1.0",
+  "tool": {
+    "name": "skipcheck",
+    "version": "0.1.0"
+  },
+  "scanId": "b6083413-2bf3-438f-9f1c-d92300b4a524",
+  "url": "http://127.0.0.1:8765/01-working-skip-link.html",
+  "finalUrl": "http://127.0.0.1:8765/01-working-skip-link.html",
+  "redirectChain": [],
+  "httpStatus": 200,
+  "timestamp": "2026-12-25T11:21:28.823Z",
+  "durationMs": 2203,
+  "environment": {
+    "browser": "chromium",
+    "browserVersion": "161.0.8219.4",
+    "headless": true,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  "config": {
+    "maxTabs": 100,
+    "timeoutMs": 60000,
+    "mainSelector": null,
+    "skipLinkSelector": null,
+    "postActivationTabLimit": 10
+  },
+  "status": "completed",
+  "mainContent": {
+    "status": "detected",
+    "selector": "#main",
+    "strategy": "main_element",
+    "confidence": "high",
+    "focusableCount": 2
+  },
+  "metrics": {
+    "baselineTabsToMain": {
+      "status": "measured",
+      "value": 10
+    },
+    "tabsToSkipLink": {
+      "status": "measured",
+      "value": 1
+    },
+    "tabsToMainWithSkip": {
+      "status": "measured",
+      "value": 2
+    },
+    "totalKeystrokesWithSkip": {
+      "status": "measured",
+      "value": 3
+    },
+    "keystrokesSaved": {
+      "status": "measured",
+      "value": 7
+    },
+    "effortReductionPercent": {
+      "status": "measured",
+      "value": 70
+    },
+    "endpointsComparable": {
+      "status": "observed",
+      "value": true
+    },
+    "uniqueFocusedElements": 10,
+    "repeatedFocusEvents": 0,
+    "mainContentReached": {
+      "baseline": true,
+      "assisted": {
+        "status": "observed",
+        "value": true
+      }
+    }
+  },
+  "skipLinks": {
+    "candidates": [
+      {
+        "selector": "html > body:nth-of-type(1) > a:nth-of-type(1)",
+        "text": "Skip to main content",
+        "href": "#main",
+        "fragment": "main",
+        "targetExists": true,
+        "targetSelector": "#main",
+        "targetRelation": "is_main",
+        "targetPrecedesLink": false,
+        "linkInsideMain": false,
+        "tabOrderIndex": 0,
+        "userProvided": false,
+        "visibilityBeforeFocus": {
+          "verdict": "hidden",
+          "reasons": [
+            "outside_viewport"
+          ],
+          "rect": {
+            "x": 0,
+            "y": -100,
+            "width": 160.96875,
+            "height": 34
+          }
+        },
+        "score": 8,
+        "confidence": "high",
+        "signals": [
+          "+3 link text resembles a skip link",
+          "+3 target is or contains the main content",
+          "+2 among the first 3 focusable elements (position 1)"
+        ],
+        "activatable": true
+      }
+    ],
+    "testedSelector": "html > body:nth-of-type(1) > a:nth-of-type(1)"
+  },
+  "baseline": {
+    "stop": {
+      "kind": "reached_goal"
+    },
+    "trace": [
+      {
+        "step": 1,
+        "key": "Tab",
+        "focus": {
+          "kind": "element",
+          "element": {
+            "sessionId": 1,
+            "tagName": "A",
+            "idAttr": null,
+            "role": "link",
+            "name": "Skip to main content",
+            "href": "#main",
+            "selector": "html > body:nth-of-type(1) > a:nth-of-type(1)",
+            "tabIndex": 0,
+            "sequentiallyFocusable": true,
+            "isFrame": false,
+            "isMain": false,
+            "inMain": false,
+            "inNavigation": false,
+            "inBanner": false,
+            "visibility": {
+              "verdict": "visible",
+              "reasons": [],
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 160.96875,
+                "height": 34
+              }
+            }
+          }
+        },
+        "scrollX": 0,
+        "scrollY": 0,
+        "urlHash": "",
+        "elapsedMs": 1287
+      },
+      {
+        "step": 2,
+        "key": "Tab",
+        "focus": {
+          "kind": "element",
+          "element": {
+            "sessionId": 2,
+            "tagName": "A",
+            "idAttr": null,
+            "role": "link",
+            "name": "Section 1",
+            "href": "/page-1",
+            "selector": "html > body:nth-of-type(1) > header:nth-of-type(1) > nav:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(1) > a:nth-of-type(1)",
+            "tabIndex": 0,
+            "sequentiallyFocusable": true,
+            "isFrame": false,
+            "isMain": false,
+            "inMain": false,
+            "inNavigation": true,
+            "inBanner": true,
+            "visibility": {
+              "verdict": "visible",
+              "reasons": [],
+              "rect": {
+                "x": 16,
+                "y": 20,
+                "width": 66.71875,
+                "height": 18
+              }
+            }
+          }
+        },
+        "scrollX": 0,
+        "scrollY": 0,
+        "urlHash": "",
+        "elapsedMs": 1321
+      },
+      {
+        "step": 3,
+        "key": "Tab",
+        "focus": {
+          "kind": "element",
+          "element": {
+            "sessionId": 3,
+            "tagName": "A",
+            "idAttr": null,
+            "role": "link",
+            "name": "Section 2",
+            "href": "/page-2",
+            "selector": "html > body:nth-of-type(1) > header:nth-of-type(1) > nav:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(2) > a:nth-of-type(1)",
+            "tabIndex": 0,
+            "sequentiallyFocusable": true,
+            "isFrame": false,
+            "isMain": false,
+            "inMain": false,
+            "inNavigation": true,
+            "inBanner": true,
+            "visibility": {
+              "verdict": "visible",
+              "reasons": [],
+              "rect": {
+                "x": 16,
+                "y": 46,
+                "width": 66.71875,
+                "height": 18
+              }
+            }
+          }
+        },
+        "scrollX": 0,
+        "scrollY": 0,
+        "urlHash": "",
+        "elapsedMs": 1354
+      },
+      {
+        "step": 4,
+        "key": "Tab",
+        "focus": {
+          "kind": "element",
+          "element": {
+            "sessionId": 4,
+            "tagName": "A",
+            "idAttr": null,
+            "role": "link",
+            "name": "Section 3",
+            "href": "/page-3",
+            "selector": "html > body:nth-of-type(1) > header:nth-of-type(1) > nav:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(3) > a:nth-of-type(1)",
+            "tabIndex": 0,
+            "sequentiallyFocusable": true,
+            "isFrame": false,
+            "isMain": false,
+            "inMain": false,
+            "inNavigation": true,
+            "inBanner": true,
+            "visibility": {
+              "verdict": "visible",
+              "reasons": [],
+              "rect": {
+                "x": 16,
+                "y": 72,
+                "width": 66.71875,
+                "height": 18
+              }
+            }
+          }
+        },
+        "scrollX": 0,
+        "scrollY": 0,
+        "urlHash": "",
+        "elapsedMs": 1387
+      },
+      {
+        "step": 5,
+        "key": "Tab",
+        "focus": {
+          "kind": "element",
+          "element": {
+            "sessionId": 5,
+            "tagName": "A",
+            "idAttr": null,
+            "role": "link",
+            "name": "Section 4",
+            "href": "/page-4",
+            "selector": "html > body:nth-of-type(1) > header:nth-of-type(1) > nav:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(4) > a:nth-of-type(1)",
+            "tabIndex": 0,
+            "sequentiallyFocusable": true,
+            "isFrame": false,
+            "isMain": false,
+            "inMain": false,
+            "inNavigation": true,
+            "inBanner": true,
+            "visibility": {
+              "verdict": "visible",
+              "reasons": [],
+              "rect": {
+                "x": 16,
+                "y": 98,
+                "width": 66.71875,
+                "height": 18
+              }
+            }
+          }
+        },
+        "scrollX": 0,
+        "scrollY": 0,
+        "urlHash": "",
+        "elapsedMs": 1420
+      },
+      {
+        "step": 6,
+        "key": "Tab",
+        "focus": {
+          "kind": "element",
+          "element": {
+            "sessionId": 6,
+            "tagName": "A",
+            "idAttr": null,
+            "role": "link",
+            "name": "Section 5",
+            "href": "/page-5",
+            "selector": "html > body:nth-of-type(1) > header:nth-of-type(1) > nav:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(5) > a:nth-of-type(1)",
+            "tabIndex": 0,
+            "sequentiallyFocusable": true,
+            "isFrame": false,
+            "isMain": false,
+            "inMain": false,
+            "inNavigation": true,
+            "inBanner": true,
+            "visibility": {
+              "verdict": "visible",
+              "reasons": [],
+              "rect": {
+                "x": 16,
+                "y": 124,
+                "width": 66.71875,
+                "height": 18
+              }
+            }
+          }
+        },
+        "scrollX": 0,
+        "scrollY": 0,
+        "urlHash": "",
+        "elapsedMs": 1454
+      },
+      {
+        "step": 7,
+        "key": "Tab",
+        "focus": {
+          "kind": "element",
+          "element": {
+            "sessionId": 7,
+            "tagName": "A",
+            "idAttr": null,
+            "role": "link",
+            "name": "Section 6",
+            "href": "/page-6",
+            "selector": "html > body:nth-of-type(1) > header:nth-of-type(1) > nav:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(6) > a:nth-of-type(1)",
+            "tabIndex": 0,
+            "sequentiallyFocusable": true,
+            "isFrame": false,
+            "isMain": false,
+            "inMain": false,
+            "inNavigation": true,
+            "inBanner": true,
+            "visibility": {
+              "verdict": "visible",
+              "reasons": [],
+              "rect": {
+                "x": 16,
+                "y": 150,
+                "width": 66.71875,
+                "height": 18
+              }
+            }
+          }
+        },
+        "scrollX": 0,
+        "scrollY": 0,
+        "urlHash": "",
+        "elapsedMs": 1487
+      },
+      {
+        "step": 8,
+        "key": "Tab",
+        "focus": {
+          "kind": "element",
+          "element": {
+            "sessionId": 8,
+            "tagName": "A",
+            "idAttr": null,
+            "role": "link",
+            "name": "Section 7",
+            "href": "/page-7",
+            "selector": "html > body:nth-of-type(1) > header:nth-of-type(1) > nav:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(7) > a:nth-of-type(1)",
+            "tabIndex": 0,
+            "sequentiallyFocusable": true,
+            "isFrame": false,
+            "isMain": false,
+            "inMain": false,
+            "inNavigation": true,
+            "inBanner": true,
+            "visibility": {
+              "verdict": "visible",
+              "reasons": [],
+              "rect": {
+                "x": 16,
+                "y": 176,
+                "width": 66.71875,
+                "height": 18
+              }
+            }
+          }
+        },
+        "scrollX": 0,
+        "scrollY": 0,
+        "urlHash": "",
+        "elapsedMs": 1521
+      },
+      {
+        "step": 9,
+        "key": "Tab",
+        "focus": {
+          "kind": "element",
+          "element": {
+            "sessionId": 9,
+            "tagName": "A",
+            "idAttr": null,
+            "role": "link",
+            "name": "Section 8",
+            "href": "/page-8",
+            "selector": "html > body:nth-of-type(1) > header:nth-of-type(1) > nav:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(8) > a:nth-of-type(1)",
+            "tabIndex": 0,
+            "sequentiallyFocusable": true,
+            "isFrame": false,
+            "isMain": false,
+            "inMain": false,
+            "inNavigation": true,
+            "inBanner": true,
+            "visibility": {
+              "verdict": "visible",
+              "reasons": [],
+              "rect": {
+                "x": 16,
+                "y": 202,
+                "width": 66.71875,
+                "height": 18
+              }
+            }
+          }
+        },
+        "scrollX": 0,
+        "scrollY": 0,
+        "urlHash": "",
+        "elapsedMs": 1556
+      },
+      {
+        "step": 10,
+        "key": "Tab",
+        "focus": {
+          "kind": "element",
+          "element": {
+            "sessionId": 10,
+            "tagName": "A",
+            "idAttr": "first-content-link",
+            "role": "link",
+            "name": "Read the full article",
+            "href": "/article/read-more",
+            "selector": "#first-content-link",
+            "tabIndex": 0,
+            "sequentiallyFocusable": true,
+            "isFrame": false,
+            "isMain": false,
+            "inMain": true,
+            "inNavigation": false,
+            "inBanner": false,
+            "visibility": {
+              "verdict": "visible",
+              "reasons": [],
+              "rect": {
+                "x": 16,
+                "y": 369.875,
+                "width": 136.96875,
+                "height": 18
+              }
+            }
+          }
+        },
+        "scrollX": 0,
+        "scrollY": 0,
+        "urlHash": "",
+        "elapsedMs": 1589
+      }
+    ],
+    "endpoint": {
+      "sessionId": 10,
+      "tagName": "A",
+      "idAttr": "first-content-link",
+      "role": "link",
+      "name": "Read the full article",
+      "href": "/article/read-more",
+      "selector": "#first-content-link",
+      "tabIndex": 0,
+      "sequentiallyFocusable": true,
+      "isFrame": false,
+      "isMain": false,
+      "inMain": true,
+      "inNavigation": false,
+      "inBanner": false,
+      "visibility": {
+        "verdict": "visible",
+        "reasons": [],
+        "rect": {
+          "x": 16,
+          "y": 369.875,
+          "width": 136.96875,
+          "height": 18
+        }
+      }
+    },
+    "tabsPressed": 10
+  },
+  "assisted": {
+    "status": "activated",
+    "candidateSelector": "html > body:nth-of-type(1) > a:nth-of-type(1)",
+    "tabsToSkipLink": 1,
+    "visibilityOnFocus": {
+      "verdict": "visible",
+      "reasons": [],
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 160.96875,
+        "height": 34
+      }
+    },
+    "scrollBefore": {
+      "x": 0,
+      "y": 0
+    },
+    "hashBefore": "",
+    "scrollAfter": {
+      "x": 0,
+      "y": 240
+    },
+    "hashAfter": "#main",
+    "focusAfterEnter": {
+      "kind": "element",
+      "element": {
+        "sessionId": 2,
+        "tagName": "MAIN",
+        "idAttr": "main",
+        "role": "main",
+        "name": "Article title Introductory paragraph. Read the full article Related article",
+        "href": null,
+        "selector": "#main",
+        "tabIndex": -1,
+        "sequentiallyFocusable": false,
+        "isFrame": false,
+        "isMain": true,
+        "inMain": true,
+        "inNavigation": false,
+        "inBanner": false,
+        "visibility": {
+          "verdict": "visible",
+          "reasons": [],
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1232
+          }
+        }
+      }
+    },
+    "outcome": {
+      "kind": "bypassed",
+      "postActivationTabs": 1,
+      "endpoint": {
+        "sessionId": 3,
+        "tagName": "A",
+        "idAttr": "first-content-link",
+        "role": "link",
+        "name": "Read the full article",
+        "href": "/article/read-more",
+        "selector": "#first-content-link",
+        "tabIndex": 0,
+        "sequentiallyFocusable": true,
+        "isFrame": false,
+        "isMain": false,
+        "inMain": true,
+        "inNavigation": false,
+        "inBanner": false,
+        "visibility": {
+          "verdict": "visible",
+          "reasons": [],
+          "rect": {
+            "x": 16,
+            "y": 129.875,
+            "width": 136.96875,
+            "height": 18
+          }
+        }
+      },
+      "focusMovedToTarget": true
+    },
+    "trace": [
+      {
+        "step": 1,
+        "key": "Tab",
+        "focus": {
+          "kind": "element",
+          "element": {
+            "sessionId": 1,
+            "tagName": "A",
+            "idAttr": null,
+            "role": "link",
+            "name": "Skip to main content",
+            "href": "#main",
+            "selector": "html > body:nth-of-type(1) > a:nth-of-type(1)",
+            "tabIndex": 0,
+            "sequentiallyFocusable": true,
+            "isFrame": false,
+            "isMain": false,
+            "inMain": false,
+            "inNavigation": false,
+            "inBanner": false,
+            "visibility": {
+              "verdict": "visible",
+              "reasons": [],
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 160.96875,
+                "height": 34
+              }
+            }
+          }
+        },
+        "scrollX": 0,
+        "scrollY": 0,
+        "urlHash": "",
+        "elapsedMs": 2024
+      },
+      {
+        "step": 2,
+        "key": "Enter",
+        "focus": {
+          "kind": "element",
+          "element": {
+            "sessionId": 2,
+            "tagName": "MAIN",
+            "idAttr": "main",
+            "role": "main",
+            "name": "Article title Introductory paragraph. Read the full article Related article",
+            "href": null,
+            "selector": "#main",
+            "tabIndex": -1,
+            "sequentiallyFocusable": false,
+            "isFrame": false,
+            "isMain": true,
+            "inMain": true,
+            "inNavigation": false,
+            "inBanner": false,
+            "visibility": {
+              "verdict": "visible",
+              "reasons": [],
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 1232
+              }
+            }
+          }
+        },
+        "scrollX": 0,
+        "scrollY": 240,
+        "urlHash": "#main",
+        "elapsedMs": 2055
+      },
+      {
+        "step": 3,
+        "key": "Tab",
+        "focus": {
+          "kind": "element",
+          "element": {
+            "sessionId": 3,
+            "tagName": "A",
+            "idAttr": "first-content-link",
+            "role": "link",
+            "name": "Read the full article",
+            "href": "/article/read-more",
+            "selector": "#first-content-link",
+            "tabIndex": 0,
+            "sequentiallyFocusable": true,
+            "isFrame": false,
+            "isMain": false,
+            "inMain": true,
+            "inNavigation": false,
+            "inBanner": false,
+            "visibility": {
+              "verdict": "visible",
+              "reasons": [],
+              "rect": {
+                "x": 16,
+                "y": 129.875,
+                "width": 136.96875,
+                "height": 18
+              }
+            }
+          }
+        },
+        "scrollX": 0,
+        "scrollY": 240,
+        "urlHash": "#main",
+        "elapsedMs": 2195
+      }
+    ]
+  },
+  "findings": [
+    {
+      "code": "MAIN_CONTENT_REACHED",
+      "severity": "info",
+      "status": "observation",
+      "path": "baseline",
+      "message": "Without a skip link, the first focusable element in main content was reached after 10 Tab presses.",
+      "evidence": [
+        "Endpoint: <a> \"Read the full article\" (#first-content-link, in main)"
+      ],
+      "recommendation": "Use this as the baseline when evaluating navigation changes.",
+      "guidance": []
+    },
+    {
+      "code": "SKIP_LINK_NAVIGATION_SUCCESS",
+      "severity": "info",
+      "status": "pass",
+      "path": "assisted",
+      "message": "Activating the skip link moved keyboard navigation into main content.",
+      "evidence": [
+        "Skip link focused after 1 Tab press: \"Skip to main content\" (html > body:nth-of-type(1) > a:nth-of-type(1))",
+        "Enter pressed; URL fragment \"\" -> \"#main\"",
+        "Scroll (0, 0) -> (0, 240)",
+        "Focus after Enter: <main> \"Article title Introductory paragraph. Read the full article Related article\" (#main, in main)",
+        "Next Tab reached <a> \"Read the full article\" (#first-content-link, in main)"
+      ],
+      "recommendation": "Preserve this behaviour; consider running SkipCheck in CI to catch regressions.",
+      "guidance": [
+        {
+          "title": "WCAG Technique G1: skip link to main content",
+          "url": "https://www.w3.org/WAI/WCAG22/Techniques/general/G1"
+        }
+      ]
+    }
+  ],
+  "limitations": [],
+  "errors": []
+}

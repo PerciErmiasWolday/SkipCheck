@@ -1,0 +1,20 @@
+<!doctype html>
+<!--
+  Test-only fixture: detects state leaking between navigation paths.
+  On any visit after the first in the same storage context, the skip link is
+  removed. If baseline and assisted paths shared a context, the assisted path
+  could not find the skip link.
+  Expected: SKIP_LINK_NAVIGATION_SUCCESS.
+-->
+<html lang="en">
+  <head><meta charset="utf-8" /><title>Isolation check</title></head>
+  <body>
+    <a id="skip" href="#main">Skip to main content</a>
+    <script>
+      if (localStorage.getItem('visited')) document.getElementById('skip').remove();
+      localStorage.setItem('visited', '1');
+    </script>
+    <nav><a href="/a">A</a> <a href="/b">B</a> <a href="/c">C</a></nav>
+    <main id="main"><a href="/content">Content</a></main>
+  </body>
+</html>

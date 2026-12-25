@@ -1,0 +1,48 @@
+SKIPCHECK
+Keyboard Navigation Analysis
+
+  Website               http://127.0.0.1:8765/02-missing-target.html
+  Browser               chromium 161.0.8219.4
+  Viewport              1280x800
+  Scan status           COMPLETED
+  Main content          #main (main element, high confidence)
+
+NAVIGATION METRICS
+
+  Baseline effort       10 Tab presses
+  Tabs to skip link     1
+  Assisted effort       not available (skip link did not lead into main content: sequential start unchanged)
+  Keystrokes saved      not available (the skip-link path did not reach main content)
+  Effort reduction      not available (the skip-link path did not reach main content)
+  Unique focus stops    10 (baseline path)
+
+SKIP LINK ANALYSIS
+
+  Detected              Yes: "Skip to main content" -> #main-content (high confidence)
+  Target exists         No
+  Keyboard reachable    Yes (after 1 Tab press)
+  Hidden before focus   Yes (outside_viewport)
+  Visible on focus      Yes
+  Navigation bypassed   No (sequential start unchanged)
+
+FINDINGS
+
+FAIL    SKIP_LINK_TARGET_MISSING
+        The skip link points to "#main-content", but no element with that id or name exists.
+        - Skip link: "Skip to main content" (html > body:nth-of-type(1) > a:nth-of-type(1))
+        - href: #main-content
+        What to do: Add id="main-content" to the main content container, or update the link's href to an existing id.
+
+FAIL    SKIP_LINK_ACTIVATION_FAILED [assisted]
+        Activating the skip link with Enter did not change where keyboard navigation continues (only the URL fragment changed).
+        - Skip link focused after 1 Tab press: "Skip to main content" (html > body:nth-of-type(1) > a:nth-of-type(1))
+        - Enter pressed; URL fragment "" -> "#main-content"
+        - Scroll (0, 0) -> (0, 0)
+        - ... 2 more (use --verbose)
+        What to do: Check that the link target exists and that no script cancels the activation.
+
+INFO    MAIN_CONTENT_REACHED [baseline]
+        Without a skip link, the first focusable element in main content was reached after 10 Tab presses.
+        - Endpoint: <a> "Read the full article" (#first-content-link, in main)
+
+SkipCheck reports observed keyboard behaviour. It does not determine WCAG conformance.

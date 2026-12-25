@@ -1,0 +1,48 @@
+<!doctype html>
+<!--
+  Fixture 04: skip link visible only when focused (with a CSS transition).
+  Target is a plain <main id="main"> WITHOUT tabindex: Enter does not focus
+  it, but browsers move the sequential focus navigation starting point.
+  Expected: hidden before focus (outside_viewport), visible on focus,
+            SKIP_LINK_NAVIGATION_SUCCESS; baseline 10, assisted 3, saved 7.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Fixture 04 - skip link visible on focus</title>
+    <style>
+      body { margin: 0; font-family: sans-serif; }
+      header { padding: 1rem; background: #eee; }
+      nav ul { list-style: none; margin: 0; padding: 0; }
+      nav li { padding: 0.25rem 0; }
+      main { padding: 1rem; min-height: 1200px; }
+    </style>
+    <style>
+      .skip-link {
+        position: absolute; left: 1rem; top: 0; padding: 0.5rem; background: #000; color: #fff;
+        transform: translateY(-200%); transition: transform 150ms ease-out;
+      }
+      .skip-link:focus { transform: translateY(0); }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+      <nav aria-label="Primary"><ul>
+      <li><a href="/page-1">Section 1</a></li>
+      <li><a href="/page-2">Section 2</a></li>
+      <li><a href="/page-3">Section 3</a></li>
+      <li><a href="/page-4">Section 4</a></li>
+      <li><a href="/page-5">Section 5</a></li>
+      <li><a href="/page-6">Section 6</a></li>
+      <li><a href="/page-7">Section 7</a></li>
+      <li><a href="/page-8">Section 8</a></li>      </ul></nav>
+    </header>
+  <main id="main">
+    <h1>Article title</h1>
+    <p>Introductory paragraph.</p>
+    <a href="/article/read-more" id="first-content-link">Read the full article</a>
+    <a href="/article/related">Related article</a>
+  </main>
+  </body>
+</html>

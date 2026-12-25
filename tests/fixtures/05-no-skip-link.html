@@ -1,0 +1,41 @@
+<!doctype html>
+<!--
+  Fixture 05: no skip link, but distractor fragment links.
+  Contains an in-page table of contents inside main and a back-to-top link
+  in the footer; neither must be mistaken for a skip link.
+  Expected: SKIP_LINK_NOT_DETECTED (manual_review, not fail); baseline 6 Tabs
+            (5 nav + first TOC link inside main); assisted path not run.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Fixture 05 - no skip link</title>
+    <style>
+      body { margin: 0; font-family: sans-serif; }
+      header { padding: 1rem; background: #eee; }
+      nav ul { list-style: none; margin: 0; padding: 0; }
+      nav li { padding: 0.25rem 0; }
+      main { padding: 1rem; min-height: 1200px; }
+    </style>
+  </head>
+  <body id="top">
+    <header>
+      <nav aria-label="Primary"><ul>
+      <li><a href="/page-1">Section 1</a></li>
+      <li><a href="/page-2">Section 2</a></li>
+      <li><a href="/page-3">Section 3</a></li>
+      <li><a href="/page-4">Section 4</a></li>
+      <li><a href="/page-5">Section 5</a></li>      </ul></nav>
+    </header>
+    <main id="main">
+      <h1>Guide</h1>
+      <nav aria-label="On this page"><ul>
+        <li><a href="#section-1">Section one</a></li>
+        <li><a href="#section-2">Section two</a></li>
+      </ul></nav>
+      <h2 id="section-1">Section one</h2><p>Text.</p>
+      <h2 id="section-2">Section two</h2><p>Text.</p>
+    </main>
+    <footer><a href="#top">Back to top</a></footer>
+  </body>
+</html>

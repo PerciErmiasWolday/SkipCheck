@@ -1,0 +1,61 @@
+<!doctype html>
+<!--
+  Fixture 06: 30 navigation links before main content, no skip link.
+  Expected: baseline 31 Tabs (30 nav + first main link), SKIP_LINK_NOT_DETECTED.
+            With --max-tabs 20: TAB_LIMIT_REACHED (incomplete) and scan status
+            "partial" - an incomplete measurement, not an accessibility failure.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Fixture 06 - long navigation</title>
+    <style>
+      body { margin: 0; font-family: sans-serif; }
+      header { padding: 1rem; background: #eee; }
+      nav ul { list-style: none; margin: 0; padding: 0; }
+      nav li { padding: 0.25rem 0; }
+      main { padding: 1rem; min-height: 1200px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Primary"><ul>
+      <li><a href="/page-1">Section 1</a></li>
+      <li><a href="/page-2">Section 2</a></li>
+      <li><a href="/page-3">Section 3</a></li>
+      <li><a href="/page-4">Section 4</a></li>
+      <li><a href="/page-5">Section 5</a></li>
+      <li><a href="/page-6">Section 6</a></li>
+      <li><a href="/page-7">Section 7</a></li>
+      <li><a href="/page-8">Section 8</a></li>
+      <li><a href="/page-9">Section 9</a></li>
+      <li><a href="/page-10">Section 10</a></li>
+      <li><a href="/page-11">Section 11</a></li>
+      <li><a href="/page-12">Section 12</a></li>
+      <li><a href="/page-13">Section 13</a></li>
+      <li><a href="/page-14">Section 14</a></li>
+      <li><a href="/page-15">Section 15</a></li>
+      <li><a href="/page-16">Section 16</a></li>
+      <li><a href="/page-17">Section 17</a></li>
+      <li><a href="/page-18">Section 18</a></li>
+      <li><a href="/page-19">Section 19</a></li>
+      <li><a href="/page-20">Section 20</a></li>
+      <li><a href="/page-21">Section 21</a></li>
+      <li><a href="/page-22">Section 22</a></li>
+      <li><a href="/page-23">Section 23</a></li>
+      <li><a href="/page-24">Section 24</a></li>
+      <li><a href="/page-25">Section 25</a></li>
+      <li><a href="/page-26">Section 26</a></li>
+      <li><a href="/page-27">Section 27</a></li>
+      <li><a href="/page-28">Section 28</a></li>
+      <li><a href="/page-29">Section 29</a></li>
+      <li><a href="/page-30">Section 30</a></li>      </ul></nav>
+    </header>
+  <main id="main">
+    <h1>Article title</h1>
+    <p>Introductory paragraph.</p>
+    <a href="/article/read-more" id="first-content-link">Read the full article</a>
+    <a href="/article/related">Related article</a>
+  </main>
+  </body>
+</html>
